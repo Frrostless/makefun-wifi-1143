@@ -5,12 +5,12 @@ worst moment every night, to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output) and prints it. Picked from a 24-candidate pool
 across six premise clusters, prescreened by a local selector and
 a dual-judge tournament. Five finalists are committed as
-successive revisions, champion last. This revision: 1, dust.
+successive revisions, champion last. This revision: 2, carried.
 """
 
 import os
 
-LINE = "Dust in my vents, a plant on my head, and you still call it 'suddenly' when I give up at 9 p.m."
+LINE = "I carried your 4K movie, your sister's call and a game update; I dropped the one thing you were staring at."
 
 
 def main() -> None:
