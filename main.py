@@ -5,12 +5,12 @@ worst moment every night, to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output) and prints it. Picked from a 24-candidate pool
 across six premise clusters, prescreened by a local selector and
 a dual-judge tournament. Five finalists are committed as
-successive revisions, champion last. This revision: 2, carried.
+successive revisions, champion last. This revision: 3, count.
 """
 
 import os
 
-LINE = "I carried your 4K movie, your sister's call and a game update; I dropped the one thing you were staring at."
+LINE = "I kept count: 212 nights you cursed me, 0 nights you updated my firmware; this is my performance review."
 
 
 def main() -> None:
