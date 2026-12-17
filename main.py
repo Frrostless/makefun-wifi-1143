@@ -5,12 +5,12 @@ worst moment every night, to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output) and prints it. Picked from a 24-candidate pool
 across six premise clusters, prescreened by a local selector and
 a dual-judge tournament. Five finalists are committed as
-successive revisions, champion last. This revision: 4, neighbour.
+successive revisions, champion last. This revision: 5, champion.
 """
 
 import os
 
-LINE = "Your neighbour has streamed 3 seasons off me since March; I die nightly so at least one of you goes to bed."
+LINE = "At 21:03 you started a 40GB download and a film; I picked which one of us was going to finish."
 
 
 def main() -> None:
