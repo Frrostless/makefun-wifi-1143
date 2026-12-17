@@ -5,12 +5,12 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 The line was picked from a 24-candidate pool across six premise
 clusters, prescreened with a local selector and a dual-judge
 tournament; five finalists are committed as successive revisions,
-champion last. This revision: 2, carried everything.
+champion last. This revision: 3, kept count 212.
 """
 
 import os
 
-LINE = "I carried your 4K movie, your sister's call and a game update; I dropped the one thing you were staring at."
+LINE = 'I kept count: 212 nights you cursed me, 0 nights you updated my firmware; this is my performance review.'
 
 
 def main() -> None:
